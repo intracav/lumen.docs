@@ -55,7 +55,7 @@ For a simple extraction, which has a low bleeding risk, apixaban is often contin
 - **Speak in whole phrases** and pause at the end of your question. Lumen uses the pause to know you've finished.
 - **Spell out tricky drug names** if Lumen mishears them, or correct them by typing after you end voice.
 - **Read it back.** Open the chat afterwards to read the answer and check the sources.
-- **Pilot listens too.** You can also talk to Lumen Pilot in its panel to get help with the app.
+- **Pilot listens too.** You can also talk to Lumen Pilot, at the bottom of the screen, to get help with the app.
 
 ## Limits and safety
 

@@ -15,8 +15,8 @@ hideAutoGrid: true
 
 Pilot works inside the app you have open, with your own permissions. It isn't a background worker: you watch every step, and you can stop it at any time.
 
-{{< screenshot src="guide-panel" alt="The Lumen Pilot panel open beside a Lumen screen, on the Ask tab" caption="The Lumen Pilot panel, with its Ask, Map and Help tabs." url="lumen.intracav.ai" >}}
-{{< chat-demo title="Lumen Pilot" caption="Illustration of the Pilot panel with a fictional request." >}}
+{{< screenshot src="guide-panel" alt="Lumen Pilot open over a Lumen screen, on Ask" caption="Lumen Pilot, with its Ask, Map and Help views." url="lumen.intracav.ai" >}}
+{{< chat-demo title="Lumen Pilot" caption="Illustration of Lumen Pilot with a fictional request." >}}
 {{< user >}}How do I start a knowledge check for my ICU staff?{{< /user >}}
 {{< lumen >}}
 Open **Live** from the sidebar, under **More**. Start a new session and add a knowledge check. I can point at each control as you go, or set it up for you if you switch to **Do it**.

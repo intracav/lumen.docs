@@ -27,7 +27,7 @@ Lumen is a web app. Open [lumen.intracav.ai](https://lumen.intracav.ai) in a bro
 {{< tab name="Computer" >}}
 1. Open [lumen.intracav.ai](https://lumen.intracav.ai) in your browser and sign in.
 2. Bookmark it, or pin the tab, so it's one click away.
-3. Use the full layout: the sidebar on the left, the chat in the middle, and panels such as sources, files and **Lumen Pilot** on the right.
+3. Use the full layout: the sidebar on the left, the chat in the middle, panels such as sources and files on the right, and **Lumen Pilot** at the bottom of the screen.
 {{< /tab >}}
 {{< tab name="Phone or tablet" >}}
 1. Open [lumen.intracav.ai](https://lumen.intracav.ai) in your phone's browser and sign in.

@@ -25,8 +25,8 @@ The feature map tells you where things are. To get a task done, such as reviewin
 ## How to open the feature map
 
 {{< steps >}}
-{{< step title="Open Lumen Pilot" >}}Click the Pilot dot on the screen, or press {{< kbd "⌘" "/" >}} (Ctrl + / on Windows) or {{< kbd "F1" >}}.{{< /step >}}
-{{< step title="Go to the Map tab" >}}In the **Lumen Pilot** panel, select **Map**. You'll see a short list of features you can search.{{< /step >}}
+{{< step title="Open Lumen Pilot" >}}Click **Ask Lumen** at the bottom of the screen, or press {{< kbd "⌘" "/" >}} (Ctrl + / on Windows) or {{< kbd "F1" >}}.{{< /step >}}
+{{< step title="Go to Map" >}}In **Lumen Pilot**, select **Map** (on a phone, it's under **More**). You'll see a short list of features you can search.{{< /step >}}
 {{< step title="Open the full map" >}}Select **See everything**. The **Feature map** page opens.{{< /step >}}
 {{< step title="Narrow the list" >}}Type in **Search features**, or choose a filter: **For you**, **All**, or a group such as **Answers & evidence** or **Policies & compliance**.{{< /step >}}
 {{< step title="Open a feature" >}}Select any feature to see its details. Then choose **Open** and the feature's name to go there, **Ask Pilot about this**, or **Read the docs**.{{< /step >}}
@@ -34,7 +34,7 @@ The feature map tells you where things are. To get a task done, such as reviewin
 
 ## What you'll see
 
-{{< screenshot src="guide-panel" alt="The Lumen Pilot panel on the Map tab, with a searchable list of features and a See everything button" caption="The Map tab in the Lumen Pilot panel. See everything opens the full feature map." url="lumen.intracav.ai" >}}
+{{< screenshot src="guide-panel" alt="Lumen Pilot on Map, with a searchable list of features and a See everything button" caption="Map in Lumen Pilot. See everything opens the full feature map." url="lumen.intracav.ai" >}}
 {{< lui-block title="Feature map" sub="Where everything is in Lumen: each part of the app, what it is for, and what is open to you here. To get something done, start from Explore." >}}
 {{< lui-rows >}}
 {{< lui-row title="Ask with sources" body="Answers & evidence" value="Available" >}}

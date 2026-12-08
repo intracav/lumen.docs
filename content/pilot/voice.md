@@ -31,7 +31,7 @@ Young Lumen is an early experiment, not a finished feature. It keeps your microp
 ## How to talk to Pilot
 
 {{< steps >}}
-{{< step title="Open Lumen Pilot" >}}Click the Pilot dot on the screen, or press {{< kbd "⌘" "/" >}} (Ctrl + / on Windows) or {{< kbd "F1" >}}.{{< /step >}}
+{{< step title="Open Lumen Pilot" >}}Click **Ask Lumen** at the bottom of the screen, or press {{< kbd "⌘" "/" >}} (Ctrl + / on Windows) or {{< kbd "F1" >}}.{{< /step >}}
 {{< step title="Start talking" >}}Select the microphone button, **Talk to Lumen**. When it says **Speak when you’re ready**, ask your question, for example "Where do I find my certifications?"{{< /step >}}
 {{< step title="Approve a plan by voice" >}}If Pilot is at the **Do it** level and shows a plan, the hint reads **Run or Cancel the plan — or just say "run it" or "cancel"**. Say "run it" to approve, or "cancel" to stop. You can still tap the buttons.{{< /step >}}
 {{< step title="Stop talking" >}}Select the button again (**End voice**) to end the voice conversation.{{< /step >}}
@@ -43,7 +43,7 @@ In an ordinary chat, the **Voice conversation** button in the message box works 
 
 {{< steps >}}
 {{< step title="Open Lumen Pilot on a computer" >}}Press {{< kbd "⌘" "/" >}} (Ctrl + / on Windows) or {{< kbd "F1" >}}.{{< /step >}}
-{{< step title="Go live" >}}In the **Lumen Pilot** panel, select **Go live (Young Lumen, always listening)**. If you see **Young Lumen is not on for this account or device.**, it isn't available to you.{{< /step >}}
+{{< step title="Go live" >}}In **Lumen Pilot**, open **More** and select **Talk hands-free**. If you see **Young Lumen is not on for this account or device.**, it isn't available to you.{{< /step >}}
 {{< step title="Talk normally" >}}A small bar on every page shows that Young Lumen is listening. It ignores ordinary conversation and acts only on what sounds like an instruction, such as naming a screen to open or saying "look up" something. What it finds appears in small windows over the page, which close when the conversation moves on.{{< /step >}}
 {{< step title="Turn it off" >}}Select **Stop Young Lumen**.{{< /step >}}
 {{< /steps >}}

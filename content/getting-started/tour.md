@@ -42,10 +42,10 @@ Press {{< kbd "⌘" "B" >}} ({{< kbd "Ctrl" "B" >}} on Windows) to pin or unpin 
 Click **Explore** to see every specialist, skill and built-in tool in one list. Filter by what you want to do, such as **Check medications** or **Code & bill**, or by kind: **Specialists**, **Skills** or **Built-in tools**. Click **Open** on a specialist, **Use** on a skill, or **Try it** on a tool.
 {{< /step >}}
 {{< step title="Open Lumen Pilot" >}}
-Click the Pilot button at the bottom of the sidebar (**Lumen Pilot**), or press {{< kbd "⌘" "/" >}}. The Pilot panel opens on the right with three tabs: **Ask**, **Map** and **Help**. Ask it anything about Lumen, such as "Where do I upload a policy?" In **Show me** mode, Pilot points at things and opens screens. Where **Do it** is available, Pilot can also do the steps for you after you approve its plan.
+Click **Ask Lumen** at the bottom of the screen, or press {{< kbd "⌘" "/" >}}. (Inside a chat, use the Pilot button at the bottom of the sidebar.) Pilot opens at the bottom of the screen, over the page you're on, with three views: **Ask**, **Map** and **Help**. Ask it anything about Lumen, such as "Where do I upload a policy?" In **Show me** mode, Pilot points at things and opens screens. Where **Do it** is available, Pilot can also do the steps for you after you approve its plan.
 {{< /step >}}
 {{< step title="Open the feature map" >}}
-In the Pilot panel, open the **Map** tab and click **See everything**. The **Feature map** lists what Lumen can do and what's available to you.
+In Pilot, open **Map** and click **See everything**. The **Feature map** lists what Lumen can do and what's available to you.
 {{< /step >}}
 {{< step title="Open Settings" >}}
 Click your name and picture at the bottom of the sidebar (**Account and settings**). Settings has six sections: **Account**, **Plan & billing**, **Preferences**, **Appearance**, **Privacy & data** and **About & legal**.
