@@ -31,9 +31,9 @@ Even at **Do it**, a "how do I…" question is still answered by showing you the
 ## How to ask Pilot to show you
 
 {{< steps >}}
-{{< step title="Open Lumen Pilot" >}}On a computer, click the Pilot dot on the screen, or press {{< kbd "⌘" "/" >}} (Ctrl + / on Windows), or press {{< kbd "F1" >}}. On a phone, tap the Pilot bar. The **Lumen Pilot** panel opens on the **Ask** tab.{{< /step >}}
-{{< step title="Check the level" >}}Under **How far Pilot may go**, make sure **Show me** is selected.{{< /step >}}
-{{< step title="Ask your question" >}}Type in the **Reply or ask Lumen…** box, or tap a suggestion such as **What can I do here?** or **Show me around**.{{< /step >}}
+{{< step title="Open Lumen Pilot" >}}Click or tap **Ask Lumen** at the bottom of the screen. On a computer you can also press {{< kbd "⌘" "/" >}} (Ctrl + / on Windows) or {{< kbd "F1" >}}. **Lumen Pilot** opens at the bottom of the screen, on **Ask**, over the page you're on.{{< /step >}}
+{{< step title="Check the level" >}}Under the message box, make sure **Show me** is selected.{{< /step >}}
+{{< step title="Ask your question" >}}Type in the **Ask Lumen…** box, or tap a suggestion such as **What can I do here?**{{< /step >}}
 {{< step title="Follow the pointer" >}}Pilot answers, points at the controls you need and can open the right screen. You do the clicking.{{< /step >}}
 {{< /steps >}}
 
