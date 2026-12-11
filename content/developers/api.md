@@ -15,6 +15,8 @@ glance:
   result: "A working call that returns an answer, its citations, and a request ID you can use for feedback."
 ---
 
+Have a developer key that starts with `lmk_`? That's a different product: see [Developer keys](/developers/developer-keys/).
+
 Lumen API v1 gives your own software the answering engine behind a [website assistant](/connect/website-assistant/). Each answer is grounded in that assistant's documents and comes with a `lumen` block listing the passages it used, including the document title, link and page numbers. The request and response follow the OpenAI chat completions shape, so most OpenAI-style clients work with a base-URL change.
 
 ## Before you start
