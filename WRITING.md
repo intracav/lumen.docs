@@ -196,6 +196,6 @@ Use only the most relevant one or two per page. Don't decorate.
 - **organizations/**: admin-console\*, departments-and-seats, audit-and-access, knowledge-packs-admin, always-on-guidance\*, ehr, super-user\* (policies, policy-monitoring → qpolicy/; website-bots → connect/)
 - **qpolicy/**\*: import-policies, policy-lifecycle (← organizations/policies), review-and-approval, attestation, compliance-coverage, regulatory-monitoring (← organizations/policy-monitoring), policy-answers, evidence-binder, health-systems
 - **connect/**\*: smart-ifu, website-assistant (← organizations/website-bots), ifu-revisions, leads-and-analytics, crm-and-webhooks
-- **developers/**: api, embed, mcp, lumen-ui\*, partner-knowledge-packs, salesiq-webhook, status
+- **developers/**: api, embed, mcp, lumen-ui\*, partner-knowledge-packs, salesiq-webhook, status, developer-keys\* (the `lmk_` keys from Settings › Developer; not website assistant keys)
 - **guides/**: existing guides (launch-a-website-bot → launch-a-website-assistant), plus set-up-a-smart-ifu\*, run-a-live-knowledge-check\*
 - **learn/**, **trust/** (privacy, responsible-ai), **plans/**, **help/** (faq, glossary, troubleshooting)

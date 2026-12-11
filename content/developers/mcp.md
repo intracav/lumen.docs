@@ -15,6 +15,8 @@ glance:
   result: "Your MCP client lists a lookup tool for each Knowledge Pack and returns cited passages."
 ---
 
+Have a developer key that starts with `lmk_`, for Claude Code or Codex? That's a different MCP server: see [Developer keys](/developers/developer-keys/).
+
 The *Model Context Protocol* (MCP) is an open standard that lets AI clients call outside tools through one interface. Instead of wiring search into each client, the client asks a server which tools it offers, and calls them when they help. Lumen runs an MCP server for each website assistant: every active *Knowledge Pack* (a curated collection of documents Lumen can search) becomes a lookup tool that returns cited passages.
 
 ## Before you start

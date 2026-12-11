@@ -28,6 +28,7 @@ Lumen answers questions from documents, and cites the passage behind each answer
 {{< card title="Lumen UI" href="/developers/lumen-ui/" icon="component" tint="accent" kicker="Interactive answers" >}}The component format Lumen writes for checklists, charts, tables and clinical cards.{{< /card >}}
 {{< card title="Zoho SalesIQ" href="/developers/salesiq-webhook/" icon="messages" tint="blue" kicker="Existing chat" >}}Keep your SalesIQ bot and have Lumen supply cited answers.{{< /card >}}
 {{< card title="Partner Knowledge Packs" href="/developers/partner-knowledge-packs/" icon="package" tint="green" kicker="Publish into Lumen" >}}Serve a signed catalog, and Lumen keeps your documents current as a cited pack.{{< /card >}}
+{{< card title="Developer keys" href="/developers/developer-keys/" icon="key" tint="accent" kicker="Your code and coding assistants" >}}Keys (`lmk_…`) for Lumen's hosted models, tools and MagicAF research methods, from your code, Claude Code or Codex.{{< /card >}}
 {{< card title="Status API" href="/developers/status/" icon="activity" tint="plum" kicker="Monitoring" >}}Service health, 90 days of history and incidents. No key needed.{{< /card >}}
 {{< /card-grid >}}
 
