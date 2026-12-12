@@ -5,14 +5,13 @@ description: "Create developer keys in Lumen's Settings, Developer page to call 
 lead: "Developer keys let your own code and coding assistants call Lumen's hosted models, reference tools and MagicAF research methods. You create them, rotate them and revoke them on one page in Lumen."
 weight: 8
 icon: key
-status: gated
 who: "developers, researchers and team admins"
-keywords: ["developer keys", "lmk", "magicaf api key", "claude code", "codex", "mcp", "device sign-in", "rotate key", "revoke key"]
+keywords: ["developer keys", "request developer access", "data policy", "lmk", "magicaf api key", "claude code", "codex", "mcp", "device sign-in", "rotate key", "revoke key"]
 glance:
   what: "Developer keys (they start with lmk_) are credentials for Intracav's hosted developer API and MCP server, created on the Developer page of Lumen's Settings."
   who: "Developers and researchers whose account or team Intracav has given developer access, and the team owners and admins who manage shared keys."
   why: "To call Lumen's models, reference tools and MagicAF research methods from your own code, Claude Code or Codex, with keys you can rotate or revoke at any time."
-  needs: "A Lumen account with developer access, which Intracav turns on for a person or a team. About 5 minutes to a first key."
+  needs: "A Lumen account with developer access. Intracav grants it to a person or a team; you ask from the Developer page. About 5 minutes to a first key once you have access."
   result: "A key exported as MAGICAF_API_KEY in your shell, and a coding assistant connected to the MagicAF MCP server."
 ---
 
@@ -24,9 +23,20 @@ Developer keys start with `lmk_`. They work only with the developer API and MCP 
 
 ## Before you start
 
-- **Developer access.** Intracav turns it on for a person or for a team (an organization, called a *team* in Lumen). If the Developer page says **No developer access here**, ask your Intracav contact or write to support@intracav.ai.
+- **Developer access.** Intracav grants it to a person or to a team (an organization, called a *team* in Lumen). If the Developer page says **No developer access here**, [request access](#how-to-request-access) from that page.
 - **The right role for the key you want.** Anyone with access can create a personal key. A project key needs the owner or developer role in that project. A team key needs the team's owner or admin role.
 - **No patient data.** Plan to send fictional or de-identified examples only. See [Limits and safety](#limits-and-safety).
+
+## How to request access
+
+{{< steps >}}
+{{< step title="Open the Developer page" >}}In Lumen, open {{< ui-path "Settings" "Developer" >}}. Without access, it shows **No developer access here**.{{< /step >}}
+{{< step title="Start the request" >}}Click **Request access**. The **Request developer access** form opens.{{< /step >}}
+{{< step title="Fill it in" >}}Check **Your name** and **Organization or institution**. Add your **Role (optional)**, and describe your project under **What you want to build (optional)**.{{< /step >}}
+{{< step title="Send it" >}}Click **Send request**. The request goes to Intracav under your account's email address, and Intracav replies to that address.{{< /step >}}
+{{< /steps >}}
+
+Afterwards the row reads **You asked on** and the date. If it has been a while, click **Ask again**. If the form can't be sent, email support@intracav.ai.
 
 ## How to create a key
 
@@ -67,11 +77,36 @@ A *project* groups keys and usage for one piece of work, such as a study or an a
 
 {{< steps >}}
 {{< step title="Create the project" >}}Under **Projects**, click **New project**. Give it a **Name** and, if you like, a **Description (optional)**.{{< /step >}}
-{{< step title="Record its data policy" >}}Under **Data**, choose **No patient data**, **De-identified data** or **Institutional approval on file**. Then click **Create project**.{{< /step >}}
+{{< step title="Choose its data policy" >}}Under **Data**, choose **No patient data**, **De-identified data** or **Institutional approval on file**. The line under the choices says what the policy does. Then click **Create project**.{{< /step >}}
 {{< step title="Create keys for it" >}}Create a key with the kind **Project: for one project** and pick the project.{{< /step >}}
 {{< /steps >}}
 
-The data policy is a record of what the project is approved to handle. It doesn't change what the API does, and it doesn't permit patient data: that needs your institution's approval and an agreement with Intracav.
+### What the data policy does
+
+The API enforces a project's data policy on every request made with the project's keys:
+
+| Data policy | What happens |
+|---|---|
+| **No patient data** | Requests carrying a patient identifier (SSN, medical record number, email, phone, fax or date of birth) are refused. |
+| **De-identified data** | The same: requests carrying one of those identifiers are refused. |
+| **Institutional approval on file** | Requests may carry patient identifiers. Model input is still de-identified before the model provider. |
+
+- **What it checks:** model calls (including streamed calls and calls from Claude Code or Codex), tool calls, and research plan reviews and interpretation checks.
+- **What a refusal looks like:** the request fails with the code `patient_data_not_allowed` and a sentence naming the kinds of identifier found, never the values. Remove them and send again. In Claude Code or Codex, the tool's answer ends in `(patient_data_not_allowed)`.
+- **What doesn't trigger it:** names, plain dates, ages, ZIP codes and web addresses. The check looks for patterns, so it can miss an identifier: it's a safeguard, not a guarantee.
+- **Keys outside a project** (personal and team keys) aren't checked this way.
+
+Choosing **Institutional approval on file** doesn't by itself permit patient data: that needs your institution's approval and an agreement with Intracav.
+
+### How to change a project's data policy
+
+{{< steps >}}
+{{< step title="Find the project" >}}In {{< ui-path "Settings" "Developer" >}}, find the project under **Projects**. Its row shows its current policy.{{< /step >}}
+{{< step title="Open the policy" >}}Click the shield icon (**Change data policy**) on the row. The **Data policy** dialog opens. Only the project's owners, and a team's owners and admins, see this button.{{< /step >}}
+{{< step title="Choose and save" >}}Choose the new policy and click **Save**. Choose **Institutional approval on file** only when your institution has approved the project for patient data.{{< /step >}}
+{{< /steps >}}
+
+The change applies to the project's keys on their next request.
 
 To retire a project, click **Archive project** on its row. Its keys stop working immediately, and its usage history is kept.
 
@@ -124,7 +159,7 @@ Once Claude Code is set up, `claude mcp list` shows the `magicaf` server as Conn
 
 ## Limits and safety
 
-- **Send no patient data.** Model calls are de-identified by pattern before they reach the model provider, and identifiers are restored in the answer. That's a safeguard, not a guarantee. Tool and research calls are sent as written. Don't send protected health information (PHI) unless your organization has a written agreement with Intracav that covers it.
+- **Send no patient data.** Model calls are de-identified by pattern before they reach the model provider, and identifiers are restored in the answer. That's a safeguard, not a guarantee. Tool and research calls aren't de-identified, though a project's [data policy](#what-the-data-policy-does) can refuse them. Don't send protected health information (PHI) unless your organization has a written agreement with Intracav that covers it.
 - **The daily allowance is shared.** Every key in a workspace draws on the same daily requests and model tokens. When they run out, calls are refused until midnight UTC.
 - **Keys act as you.** A key stops working if you leave the team, lose your project role, or the workspace's developer access ends.
 - **Developer keys work only on the developer API and MCP server.** They can't sign in to Lumen, read your chats or change your team.
@@ -135,7 +170,10 @@ Endpoints, error codes and exact limits are on MagicAF: [Hosted API](https://mag
 ## FAQ
 
 {{< faq question="How do I get developer access?" >}}
-Intracav turns it on for a person or a team. Ask your Intracav contact, or write to support@intracav.ai.
+Open {{< ui-path "Settings" "Developer" >}} and click **Request access**. Intracav grants access to a person or a team and replies by email. If the form won't send, email support@intracav.ai.
+{{< /faq >}}
+{{< faq question="Why was my request refused with patient_data_not_allowed?" >}}
+The key belongs to a project set to **No patient data** or **De-identified data**, and the request contained what looks like an SSN, medical record number, email, phone or fax number, or date of birth. Remove it and send again.
 {{< /faq >}}
 {{< faq question="I lost my key. Can I see it again?" >}}
 No. Lumen keeps only a fingerprint. Rotate the key to get a new secret with the same settings, or create a new one.
