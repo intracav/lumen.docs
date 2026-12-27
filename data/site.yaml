@@ -2,7 +2,7 @@
 # Do not add counts here unless they were verified against lumen_server source the same day.
 
 announcement:
-  title: "Meet Pilot:"
+  title: "Ask Lumen:"
   text: "Lumen can now show you around the app, or do the clicks for you."
   href: "/pilot/"
 
@@ -60,7 +60,7 @@ areas:
   - { title: "Clinical tools", icon: pill, tint: accent, href: "/tools/", text: "Drug checks, calculators, codes, trials and literature, looked up live rather than recalled." }
   - { title: "Knowledge", icon: library, tint: green, href: "/knowledge/", text: "Your documents, folders and knowledge packs, so answers draw on your own material." }
   - { title: "Workflows", icon: workflow, tint: green, href: "/workflows/", text: "Recurring work that runs on a schedule, such as recall watches and evidence alerts." }
-  - { title: "Pilot", icon: navigation, tint: accent, href: "/pilot/", text: "Lumen shows you where things are, or does the clicks for you once you confirm." }
+  - { title: "Ask Lumen", icon: navigation, tint: accent, href: "/pilot/", text: "Lumen shows you where things are, or does the clicks for you once you confirm." }
   - { title: "Live", icon: radio, tint: blue, href: "/live/", text: "Real-time sessions with polls and knowledge checks. People join from their phones." }
   - { title: "Learning", icon: graduation, tint: plum, href: "/learning/", status: gated, text: "Courses, assignments, CE tracking and your certification binder." }
   - { title: "Research", icon: flask, tint: blue, href: "/research/", text: "A statistics workspace. Your data stays on your device." }

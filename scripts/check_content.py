@@ -20,6 +20,7 @@ FORBIDDEN = [
     (r"\bwebsite bots?\b|\bchat ?bots?\b", 'say "website assistant"'),
     (r"\bSpaces?\b(?! ?bar)", 'say "Folder"'),
     (r"\bcontent packs?\b|\bknowledge extensions?\b", 'say "Knowledge Pack"'),
+    (r"\b(Lumen Pilot|Young Lumen|Ask Pilot)\b", 'one helper named "Lumen"; say "Ask Lumen"'),
     (r"\bbaseline knowledge\b", 'say "Always-on guidance"'),
     (r"\b(SecurAcath|Interrad|Covalon|Wayne Health)\b", "real customer/company name; use the fictional cast (WRITING.md)"),
     (r"you earn 70%|lumen keeps 30%|export as agent", "retired product claim"),

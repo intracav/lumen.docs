@@ -1,8 +1,8 @@
 ---
 title: "See everything Lumen does on the feature map"
 navTitle: "Feature map"
-description: "The feature map lists every part of Lumen, what it's for, how the parts fit together, and which ones are open to you. You open it from Lumen Pilot."
-lead: "One page that answers \"what's in Lumen, and can I use it here?\" Open it from Lumen Pilot."
+description: "The feature map lists every part of Lumen, what it's for, how the parts fit together, and which ones are open to you. You open it from Ask Lumen."
+lead: "One page that answers \"what's in Lumen, and can I use it here?\" Open it from Ask Lumen."
 weight: 2
 icon: map
 glance:
@@ -13,7 +13,7 @@ glance:
   result: "A clear picture of what Lumen offers you, with a direct way into each part."
 ---
 
-Lumen covers chat, specialists, knowledge, workflows, Live sessions, policies and more. The **feature map** puts all of it on one page. Each entry says what that part of Lumen is for, who it's for and whether you can use it right now. You open the feature map from **Lumen Pilot**, the assistant for the Lumen app.
+Lumen covers chat, specialists, knowledge, workflows, Live sessions, policies and more. The **feature map** puts all of it on one page. Each entry says what that part of Lumen is for, who it's for and whether you can use it right now. You open the feature map from **Ask Lumen**, at the bottom of the screen.
 
 The feature map tells you where things are. To get a task done, such as reviewing a medication list or drafting a handout, start from [Explore](/skills-and-specialists/explore/) instead.
 
@@ -25,16 +25,16 @@ The feature map tells you where things are. To get a task done, such as reviewin
 ## How to open the feature map
 
 {{< steps >}}
-{{< step title="Open Lumen Pilot" >}}Click **Ask Lumen** at the bottom of the screen, or press {{< kbd "⌘" "/" >}} (Ctrl + / on Windows) or {{< kbd "F1" >}}.{{< /step >}}
-{{< step title="Go to Map" >}}In **Lumen Pilot**, select **Map** (on a phone, it's under **More**). You'll see a short list of features you can search.{{< /step >}}
+{{< step title="Open Ask Lumen" >}}Click **Ask Lumen** at the bottom of the screen, or press {{< kbd "⌘" "/" >}} (Ctrl + / on Windows) or {{< kbd "F1" >}}.{{< /step >}}
+{{< step title="Go to Map" >}}Open the menu that reads **Do it**, **Show me** or **More**, and choose **Map and help**. On **Map**, you'll see a short list of features you can search.{{< /step >}}
 {{< step title="Open the full map" >}}Select **See everything**. The **Feature map** page opens.{{< /step >}}
 {{< step title="Narrow the list" >}}Type in **Search features**, or choose a filter: **For you**, **All**, or a group such as **Answers & evidence** or **Policies & compliance**.{{< /step >}}
-{{< step title="Open a feature" >}}Select any feature to see its details. Then choose **Open** and the feature's name to go there, **Ask Pilot about this**, or **Read the docs**.{{< /step >}}
+{{< step title="Open a feature" >}}Select any feature to see its details. Then choose **Open** and the feature's name to go there, **Ask Lumen about this**, or **Read the docs**.{{< /step >}}
 {{< /steps >}}
 
 ## What you'll see
 
-{{< screenshot src="guide-panel" alt="Lumen Pilot on Map, with a searchable list of features and a See everything button" caption="Map in Lumen Pilot. See everything opens the full feature map." url="lumen.intracav.ai" >}}
+{{< screenshot src="guide-panel" alt="Map, with a searchable list of features and a See everything button" caption="Map in Lumen. See everything opens the full feature map." url="lumen.intracav.ai" >}}
 {{< lui-block title="Feature map" sub="Where everything is in Lumen: each part of the app, what it is for, and what is open to you here. To get something done, start from Explore." >}}
 {{< lui-rows >}}
 {{< lui-row title="Ask with sources" body="Answers & evidence" value="Available" >}}
@@ -75,7 +75,7 @@ Each feature's page has the same sections: **Why it matters**, **Who it is for**
 - **Use For you first.** It hides what you can't use, so the list stays short.
 - **Admins: look for Needs setup.** It's a quick way to see which team features still need a setup step.
 - **New features are marked.** A feature added recently shows as new until you open it.
-- **Ask Pilot when you're stuck.** **Ask Pilot about this** opens Pilot with a question about that feature.
+- **Ask when you're stuck.** **Ask Lumen about this** opens Lumen with a question about that feature.
 
 ## Limits and safety
 
@@ -91,8 +91,8 @@ The feature map is a guide to the whole app: every area and whether it's open to
 {{< faq question="Why is a feature I expected marked Not available here?" >}}
 It may need a team workspace, a team admin or a different plan. The map gives the reason. If you belong to a team, switch to it in the sidebar and check again. See [Plans](/plans/) for what each plan includes.
 {{< /faq >}}
-{{< faq question="Can I open the feature map without Pilot?" >}}
-Pilot is the way in. Open Pilot, choose **Map**, then **See everything**.
+{{< faq question="Can I open the feature map another way?" >}}
+**Ask Lumen** is the way in. Open its menu, choose **Map and help**, then **Map** and **See everything**.
 {{< /faq >}}
 
 ## Next steps

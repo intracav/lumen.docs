@@ -40,6 +40,10 @@ Your go-ahead for an action that leaves Lumen, such as sending an email or writi
 
 A file Lumen creates in a chat, such as a Word document, slide deck, spreadsheet, PDF or web page, that opens beside the conversation for you to review, edit and download. See [Artifacts](/chat/artifacts/).
 
+### Ask Lumen {#pilot}
+
+The way to get help with the app itself, at the bottom of the screen. It has two levels, [Show me](#show-me) and [Do it](#do-it), and works in your open app, not in the background. See [Ask Lumen](/pilot/).
+
 ### Attestation {#attestation}
 
 In qPolicy, a staff member's record that they have read a specific version of a policy. Attestations are tied to that version, so a new version needs a new attestation. See [Attestation](/qpolicy/attestation/).
@@ -84,7 +88,7 @@ A group inside a team, such as ICU or Emergency, with its own members, knowledge
 
 ### Do it {#do-it}
 
-The Pilot setting where Pilot can also do the work in the app for you. You approve its plan first. It's offered only where your account's Pilot can act in the app. See [Show me and Do it](/pilot/show-me-and-do-it/).
+The level at which Lumen can also do the work in the app for you. You approve its plan first. It's offered only where your account allows it. See [Show me and Do it](/pilot/show-me-and-do-it/).
 
 ## E
 
@@ -112,7 +116,7 @@ When an AI model reasons through a problem before it writes the answer. In Lumen
 
 ### Feature map {#feature-map}
 
-A map of Lumen's features that you open from Pilot, to find where things are and jump to them. See [Feature map](/pilot/feature-map/).
+A map of Lumen's features that you open from Ask Lumen, to find where things are and jump to them. See [Feature map](/pilot/feature-map/).
 
 ### FHIR {#fhir}
 
@@ -230,10 +234,6 @@ Where Lumen keeps messages on your device when they can't be sent, for example w
 
 Protected health information: health information that can identify a person. Don't enter PHI in Lumen unless your organization permits it. See [Privacy and data](/trust/privacy/).
 
-### Pilot {#pilot}
-
-Lumen's in-app guide that works in the Lumen app with you. It has two settings, [Show me](#show-me) and [Do it](#do-it), and runs in your open app, not in the background. See [Pilot](/pilot/).
-
 ### Prompt {#prompt}
 
 What you type to an AI. A good prompt reads like a good consult request: context, a specific question and the output you need. See [Prompting for clinicians](/learn/prompting-for-clinicians/).
@@ -278,7 +278,7 @@ The HIPAA de-identification method that lists 18 kinds of identifiers to remove.
 
 ### Satellite {#satellite}
 
-Pairs your phone with Lumen on your desktop by scanning a code, so the phone can act as a remote and touchpad and approve Pilot plans. Lumen's server relays the connection but never runs actions itself. See [Satellite](/pilot/satellite/).
+Pairs your phone with Lumen on your desktop by scanning a code, so the phone can act as a remote and touchpad and approve Lumen's plans. Lumen's server relays the connection but never runs actions itself. See [Satellite](/pilot/satellite/).
 
 ### Searchable {#searchable}
 
@@ -290,7 +290,7 @@ Your personal notes in Lumen (shown as **Notes** under Memory), which Lumen can 
 
 ### Show me {#show-me}
 
-The Pilot setting where Pilot answers, points to things and opens screens to walk you through a task. It never changes anything. See [Show me and Do it](/pilot/show-me-and-do-it/).
+The level at which Lumen answers, points to things and opens screens to walk you through a task. It never changes anything. See [Show me and Do it](/pilot/show-me-and-do-it/).
 
 ### Skill {#skill}
 

@@ -39,7 +39,7 @@ A dash (—) means the plan doesn't include the feature. "Team" means the featur
 | [Specialists and skills](/skills-and-specialists/) | Yes | Yes | Yes | Yes |
 | Core clinical tools: drug interactions, renal dosing, calculators, codes, PubMed | Yes | Yes | Yes | Yes |
 | [Document exports](/tools/document-generation/) (Word, PDF, slides, spreadsheets) | Yes | Yes | Yes | Yes |
-| [Pilot](/pilot/) | Yes | Yes | Yes | Yes |
+| [Ask Lumen in the app](/pilot/) | Yes | Yes | Yes | Yes |
 | Deep web research, clinical trial search, FHIR lookups | — | Yes | Yes | Yes |
 | [De-identification tool](/tools/privacy/) | — | Yes | Yes | Yes |
 | Send email (after your approval), run a workflow from chat | — | Yes | Yes | Yes |

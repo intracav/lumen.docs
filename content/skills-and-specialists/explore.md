@@ -57,7 +57,7 @@ The same specialists also appear when you type `@` in any chat, as above. Skills
 
 - **Specialists open their own page.** The page shows what the specialist produces (**You get:**), one-tap tasks under **Start with**, a box under **Or describe the task**, anything **Running now**, and **Pick up where you left off** for recent work.
 - **Your own skills are here too.** Skills you made are marked **Yours**, and your team's are marked **Your team**. Click **Manage your skills** to create or edit your own. See [Use and create skills](/skills-and-specialists/skills/).
-- **The feature map is different.** Explore is for getting work done. The *feature map*, opened from Lumen Pilot, shows where every part of the app is and how the parts fit together. See [Feature map](/pilot/feature-map/).
+- **The feature map is different.** Explore is for getting work done. The *feature map*, opened from **Ask Lumen**, shows where every part of the app is and how the parts fit together. See [Feature map](/pilot/feature-map/).
 - **Old links still work.** Links to the former specialist gallery open Explore with only specialists showing.
 
 ## Limits and safety

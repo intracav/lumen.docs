@@ -91,7 +91,7 @@ If something can't be verified, leave it out or describe it more generally. Neve
 - **No BAA claim.** `lumen_server/config/production.toml` records that no plan currently has a BAA-backed model path (open compliance item). Do **not** write "BAA available". Do write: "Don't enter protected health information (PHI) unless your organization has a written agreement with Intracav that covers it. Contact Intracav to discuss your organization's requirements." Use fictional or de-identified details in examples.
 - **No patient product:** Lumen is for clinicians, staff, organizations and device makers. Don't describe patient-facing pathways. Patient *handouts* written by clinicians are fine.
 - **Workflows:** scheduled and triggered runs are unattended. A run started from the editor canvas stops if you close it.
-- **Pilot** runs in your open app; it isn't a background worker.
+- **Steps Lumen does in the app** run in your open app; that isn't background work.
 - **Studio** ships dark (off by default). Mark it `status: gated` and explain that it's being rolled out.
 - **qPolicy** is a **Lumen Max add-on**. It answers from **your own policy manual**, not a "dedicated instance". TJC content is a chapter skeleton only. Policy conflict detection finds overlaps and duplicates for a person to merge; it is **not** a contradiction detector. There's no EHR, AD or SAML SSO integration for qPolicy. Nothing publishes automatically.
 - **Lumen Connect:** website-assistant citations show the **document and page**. CRM destinations are **Zoho CRM and HubSpot** (not Salesforce). There are no per-team analytics views and no categorized declines. Smart IFU self-serve needs **Max**. Don't feature unclaimed pages.
@@ -107,8 +107,8 @@ If something can't be verified, leave it out or describe it more generally. Neve
 | **Specialist** (the persona you call with `@`) | agent (except the Workflow builder's "Agent" step, and in `learn/` concept pages explaining AI agents generally) |
 | **Skill** (`/` command) | prompt template |
 | **Explore** (the one list of specialists, skills and tools) | catalog, marketplace |
-| **Pilot**, with modes **Show me** and **Do it** | guide mode, autopilot |
-| **Feature map** (opened from Pilot) | Discover |
+| **Lumen** / **Ask Lumen** for the in-app helper, with levels **Show me** and **Do it**; **hands-free** for its listening mode | Pilot, Lumen Pilot, Young Lumen, guide mode, autopilot |
+| **Feature map** (opened from Ask Lumen) | Discover |
 | **Team** for an organization *as the app labels it*. In prose for hospital or device-maker readers you may say "organization", and add "(called a *team* in Lumen)" once per page | Space |
 | **Folder** | Space |
 | **Department** | sub-team |
@@ -182,7 +182,7 @@ Use only the most relevant one or two per page. Don't decorate.
 
 `*` = new page. `→` = moved (old path goes in `aliases:`).
 
-- **getting-started/**: what-is-lumen (done, the model page), first-chat, tour\* (Home, Explore, sidebar, Pilot, Settings), on-your-devices\* (web, desktop, phone; only what exists), check-interaction, find-a-code, differential, draft-a-note, run-a-calculator
+- **getting-started/**: what-is-lumen (done, the model page), first-chat, tour\* (Home, Explore, sidebar, Ask Lumen, Settings), on-your-devices\* (web, desktop, phone; only what exists), check-interaction, find-a-code, differential, draft-a-note, run-a-calculator
 - **chat/**: sending-messages, responses, sources, thinking, artifacts, interactive-answers\* (Lumen UI for non-technical readers), attachments, dictation, editing-and-branching, memory, models (plans and the model; honest), sharing
 - **skills-and-specialists/**: explore\*, specialists/ (+ one page per key specialist that exists), skills, working-with-a-specialist\* (← agent-mode), approvals\*, verified-results\*
 - **tools/**: calculators, coding-labs, document-generation, literature-research, medications, patient-records, privacy, protocols-decisions, search-sources, tool-index

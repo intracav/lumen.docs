@@ -1,19 +1,19 @@
 ---
 title: "Use your phone as a remote for Lumen"
 navTitle: "Your phone as a remote"
-description: "Pair your phone with Lumen on your computer to point, tap, present and approve Lumen Pilot plans from your hand. Pairing codes last 5 minutes."
-lead: "Pair your phone with Lumen on your computer. Then you can point at the big screen, press controls and approve Pilot's plans from across the room."
+description: "Pair your phone with Lumen on your computer to point, tap, present and approve Lumen's plans from your hand. Pairing codes last 5 minutes."
+lead: "Pair your phone with Lumen on your computer. Then you can point at the big screen, press controls and approve Lumen's plans from across the room."
 weight: 3
 icon: smartphone
 glance:
   what: "Lumen Satellite pairs your phone with Lumen on your computer, so the phone works as a remote: a touchpad, a pointer and an approval button."
-  who: "Anyone presenting from Lumen, such as an educator running a Live session on a conference-room screen, or anyone who wants to approve Pilot plans from their phone."
-  why: "To control what's on the big screen and say yes or no to Pilot's plans without walking back to the keyboard."
+  who: "Anyone presenting from Lumen, such as an educator running a Live session on a conference-room screen, or anyone who wants to approve Lumen's plans from their phone."
+  why: "To control what's on the big screen and say yes or no to Lumen's plans without walking back to the keyboard."
   needs: "Lumen open on a computer, and Lumen on your phone signed in to the same account. About 2 minutes to pair."
   result: "Your phone paired with your computer, ready to point, tap and approve."
 ---
 
-When you're presenting from Lumen, for example running a Live knowledge check on a unit TV, the keyboard is often across the room. **Lumen Satellite** turns your phone into a remote for the Lumen screen on your computer. You can move a pointer, press buttons, and approve or cancel a **Lumen Pilot** plan from your hand. Pilot is the assistant that can do steps in the app for you after you approve its plan.
+When you're presenting from Lumen, for example running a Live knowledge check on a unit TV, the keyboard is often across the room. **Lumen Satellite** turns your phone into a remote for the Lumen screen on your computer. You can move a pointer, press buttons, and approve or cancel a plan from your hand when Lumen offers to do steps in the app for you.
 
 ## Before you start
 
@@ -33,12 +33,12 @@ When you're presenting from Lumen, for example running a Live knowledge check on
 
 Codes last 5 minutes. If yours runs out, the panel says **Expired**. Select **New code** and try again.
 
-## How to approve a Pilot plan from your phone
+## How to approve a plan from your phone
 
 {{< steps >}}
-{{< step title="Ask Pilot for something on the computer" >}}For example: "Open the sepsis knowledge check and show the results on screen."{{< /step >}}
-{{< step title="Check the plan on the big screen" >}}Pilot shows its **Lumen plan** on the computer.{{< /step >}}
-{{< step title="Answer on your phone" >}}On your phone, the **Lumen Pilot** card reads **Waiting for your approval**. Tap **Run** to approve the plan the computer is showing, or **Cancel**. While it runs, tap **Stop** to end it.{{< /step >}}
+{{< step title="Ask Lumen for something on the computer" >}}Use **Ask Lumen** at the bottom of the screen. For example: "Open the sepsis knowledge check and show the results on screen."{{< /step >}}
+{{< step title="Check the plan on the big screen" >}}Lumen lists the steps of its plan on the computer.{{< /step >}}
+{{< step title="Answer on your phone" >}}On your phone, the **Lumen** card reads **Waiting for your approval**. Tap **Run** to approve the plan the computer is showing, or **Cancel**. While it runs, tap **Stop** to end it.{{< /step >}}
 {{< /steps >}}
 
 ## What you'll see
@@ -68,7 +68,7 @@ On the phone, Satellite has three tabs:
 
 - **The phone controls the screen it's paired with.** Anyone holding your paired phone can press controls on that computer. Approve only a phone you're holding, and disconnect phones you've lent or lost.
 - **Lumen relays; it doesn't act on its own.** Lumen's server passes messages between the two devices. The actions happen in the app on your computer, under your account and permissions.
-- **Pilot's limits still apply.** Approving from the phone is the same as pressing **Run** on the computer. Controls Pilot never presses, such as delete, publish or sign, stay blocked.
+- **The same limits apply.** Approving from the phone is the same as pressing **Run** on the computer. Controls Lumen never presses, such as delete, publish or sign, stay blocked.
 - **Pairing codes expire after 5 minutes.** Generate a new code if yours runs out.
 
 ## FAQ
@@ -82,8 +82,8 @@ Open the pairing panel on your computer ({{< ui-path "More" "Live" >}}, then **M
 {{< faq question="Can I pair more than one phone?" >}}
 Yes, up to 5 paired sessions per account.
 {{< /faq >}}
-{{< faq question="Can I approve Pilot plans from my phone when I'm away from the computer?" >}}
-The phone approves the plan the computer is showing. Pilot still runs in the Lumen app open on that computer, so the app has to stay open there.
+{{< faq question="Can I approve plans from my phone when I'm away from the computer?" >}}
+The phone approves the plan the computer is showing. The steps still run in the Lumen app open on that computer, so the app has to stay open there.
 {{< /faq >}}
 
 ## Next steps
