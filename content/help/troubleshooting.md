@@ -86,8 +86,8 @@ Closing the tab or your laptop doesn't interrupt a reply. Chats and Specialist w
 
 ### "This answer paused to work in the app, and the pause expired"
 
-- **Cause:** **Pilot**, the feature that works in the Lumen app for you, paused to act on screen and the pause ran out before it could continue. Pilot runs in your open app, not in the background.
-- **Fix:** Ask again to pick up where it left off, and keep the app open while Pilot works.
+- **Cause:** Lumen was doing steps in the app for you, paused to act on screen, and the pause ran out before it could continue. These steps run in your open app, not in the background.
+- **Fix:** Ask again to pick up where it left off, and keep the app open while Lumen works.
 
 ## Sources and citations
 
@@ -145,7 +145,7 @@ Closing the tab or your laptop doesn't interrupt a reply. Chats and Specialist w
 - **Cause:** Approval only happens on the approval card. Typed approval does nothing, by design.
 - **Fix:** Press **Approve** on the card. It runs exactly as shown. See [Approvals](/skills-and-specialists/approvals/).
 
-## Workflows, Pilot and Satellite
+## Workflows, Ask Lumen and Satellite
 
 ### My workflow stopped when I closed the editor
 

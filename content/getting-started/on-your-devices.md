@@ -27,7 +27,7 @@ Lumen is a web app. Open [lumen.intracav.ai](https://lumen.intracav.ai) in a bro
 {{< tab name="Computer" >}}
 1. Open [lumen.intracav.ai](https://lumen.intracav.ai) in your browser and sign in.
 2. Bookmark it, or pin the tab, so it's one click away.
-3. Use the full layout: the sidebar on the left, the chat in the middle, panels such as sources and files on the right, and **Lumen Pilot** at the bottom of the screen.
+3. Use the full layout: the sidebar on the left, the chat in the middle, panels such as sources and files on the right, and **Ask Lumen** at the bottom of the screen.
 {{< /tab >}}
 {{< tab name="Phone or tablet" >}}
 1. Open [lumen.intracav.ai](https://lumen.intracav.ai) in your phone's browser and sign in.
@@ -42,7 +42,7 @@ Chats and specialist work run on Lumen's servers, not in your browser. If you cl
 
 ## How to pair your phone with Lumen Satellite
 
-*Lumen Satellite* pairs your phone with Lumen on your computer, so the phone can act as a remote. For example, you can use it as a pointer or touchpad, or approve a plan Lumen Pilot has proposed.
+*Lumen Satellite* pairs your phone with Lumen on your computer, so the phone can act as a remote. For example, you can use it as a pointer or touchpad, or approve a plan Lumen has proposed.
 
 {{< steps >}}
 {{< step title="On your computer, open Live" >}}
@@ -83,7 +83,7 @@ To unpair, go back to **Live** on your computer, click **Manage** on the card, a
 
 - Lumen needs an internet connection to answer.
 - A pairing code works for about 5 minutes. You can pair up to 5 devices at a time, and an unused pairing ends after about two weeks.
-- Lumen Pilot runs in the app you have open. Closing the app stops Pilot, even though chat answers keep running on the server.
+- Steps Lumen does for you in the app run in the app you have open. Closing the app stops them, even though chat answers keep running on the server.
 - Work that runs longer than about an hour stops. If a server problem interrupts an answer, Lumen marks it as interrupted and keeps the text written so far. Click **Retry** to run it again.
 - Native desktop and phone apps are being prepared. Until your organization tells you otherwise, use the web app.
 

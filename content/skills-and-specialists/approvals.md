@@ -72,7 +72,7 @@ After you act, the card shows one of these:
 - **Cards expire after 30 minutes.** An old card can't be approved later by accident. Ask again to get a new one.
 - **Each approval runs once.** A card can't be approved twice, and an interrupted action is never retried automatically.
 - **Workflows run as configured.** Workflows you build run their steps, such as sending an email or posting to Slack, as you set them up, without asking each time. Review a workflow's steps before you turn it on. See [Workflows](/workflows/).
-- **Pilot has its own plan review.** When Lumen Pilot works in the app for you, you review its plan and click **Run** first. See [Show me and Do it](/pilot/show-me-and-do-it/).
+- **Steps in the app have their own plan review.** When Lumen works in the app for you, you review its plan and click **Run** first. See [Show me and Do it](/pilot/show-me-and-do-it/).
 
 ## Limits and safety
 

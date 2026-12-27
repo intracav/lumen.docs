@@ -29,7 +29,7 @@ Read [What is Lumen?](/getting-started/what-is-lumen/) for the short version: wh
 Sign up at [lumen.intracav.ai](https://lumen.intracav.ai), then follow [Ask your first question](/getting-started/first-chat/). Open one source and check it says what the answer says.
 {{< /step >}}
 {{< step title="Take the tour (3 minutes)" >}}
-[Find your way around Lumen](/getting-started/tour/): Home, the sidebar, Explore, Lumen Pilot and Settings.
+[Find your way around Lumen](/getting-started/tour/): Home, the sidebar, Explore, Ask Lumen and Settings.
 {{< /step >}}
 {{< /steps >}}
 
@@ -38,7 +38,7 @@ Sign up at [lumen.intracav.ai](https://lumen.intracav.ai), then follow [Ask your
 {{< card-grid cols="3" >}}
 {{< card title="What is Lumen?" href="/getting-started/what-is-lumen/" icon="lumen" tint="blue" kicker="2 minutes" >}}What Lumen does, who uses it, and how it keeps you in control.{{< /card >}}
 {{< card title="Ask your first question" href="/getting-started/first-chat/" icon="message" tint="blue" kicker="5 minutes" >}}Sign in, ask, and learn to read a cited answer.{{< /card >}}
-{{< card title="Find your way around" href="/getting-started/tour/" icon="compass" tint="plum" kicker="5 minutes" >}}Home, the sidebar, Explore, Pilot and Settings.{{< /card >}}
+{{< card title="Find your way around" href="/getting-started/tour/" icon="compass" tint="plum" kicker="5 minutes" >}}Home, the sidebar, Explore, Ask Lumen and Settings.{{< /card >}}
 {{< /card-grid >}}
 
 ## Try an everyday task
